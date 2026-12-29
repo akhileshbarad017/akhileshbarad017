@@ -1,4 +1,4 @@
-# Hi, I'm Akhilesh Barad
+# Akhilesh Barad, VAPT Analyst and Penetration Tester
 
 I'm a VAPT Analyst based in Ahmedabad, India. I test web apps, APIs, networks and cloud environments, and build Python tools that speed up security reporting.
 
